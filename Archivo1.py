@@ -3,3 +3,6 @@ def imprimeNombre():
     
 def addDescription():
     print("esto es una demo")
+
+def imprimirDiego():
+    print("hola andres")
